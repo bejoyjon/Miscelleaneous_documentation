@@ -61,3 +61,21 @@ Scientists and thinkers in the video discuss several competing definitions and f
 *   **Keeping moving and far from equilibrium:** Schrödinger's idea that life keeps moving long after it should have settled down, framed by physicists as a far-from-equilibrium system that takes in low-entropy energy and exports entropy to its surroundings (7:15-8:11, 8:51-9:02, 10:00-10:19).
 *   **Self-organization and heritability:** Systems that are self-constructing, able to grow, heal, or reproduce, and pass down mutable instructions across generations (10:20-10:55).
 *   **Information management in context:** Defining life by how information is stored, processed, and actively flows within a larger functional system or ecosystem, rather than just static genetic code (11:16-12:58, 12:59-13:27).
+
+## AI and life
+
+### is AI alive?
+The speakers in the video present contrasting views on whether AI can or should be considered life (14:44-19:54):
+
+**Points in favor of AI being part of or resembling life:**
+
+*   **Chemistry may not be required:** The video notes that life might not strictly depend on chemical processes, meaning AI or self-replicating technology could resemble life without biological chemistry (14:44-15:02).
+*   **Functional and ecological roles:** One speaker argues that living systems are defined by functionality and ecological relations, suggesting there is no profound difference between computation on silicon and computation on neural tissue (15:27-15:48).
+*   **Blurring categories and hybrid systems:** The boundaries between artificial, machine, natural, and living are eroding, with future AI potentially incorporating living components like neural tissue (15:49-16:17).
+*   **Product of life and the technosphere:** Another speaker views everything after the origin of life—including human technology and AI—as part of life's ongoing structure, describing AI as extra brain tissue produced by humans and the broader technosphere (16:27-16:56, 17:45-17:58).
+
+**Points against AI qualifying as life or true intelligence:**
+
+*   **Lack of self-replication in isolation:** AI does not replicate on its own in isolation; rather, humans build computers and data centers (16:58-17:04, 17:34-17:44).
+*   **No independent agency or chosen goals:** A speaker states that AI lacks its own causal power and agency, noting that true intelligence involves choosing which problem to solve rather than following instructions and algorithmic scripts (18:16-19:00).
+*   **Artificial mimicry rather than conscious experience:** Machines are described as "artificial mimics" that emulate only about **10 to 15%** of what a human brain does, lacking the rich conscious experience, feelings, taste, and smell of being alive (19:01-19:53).
