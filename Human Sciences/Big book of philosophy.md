@@ -50,3 +50,14 @@ Some things like sports, esp very "raw" sports like wrestling, running, even che
 ## Miscellaneous
 Rat experiment - drug laced water fed in a cage of rats, they all died. But drug laced water in a very stimulating cage with all kinds of rat 'toys', the rats avoided drug laced water. Probably because the rats liked the goals they got (how does their brain come to 'like' the goals like wheels and toys)....and the drug laced water became a hindrance to the goal. --> check and add if studies show similar in Human beings.
 
+
+## what is life 
+https://youtu.be/4vUNqOeOVos?si=No1qO8stvpfMSVV9
+
+Scientists and thinkers in the video discuss several competing definitions and frameworks for life rather than a single settled answer (0:00-0:17, 20:39-21:02):
+
+*   **Darwinian evolution and self-replication:** Historically associated with NASA's definition of a self-replicating chemical system capable of Darwinian evolution, focusing on hereditary variation and natural selection (2:42-3:13, 5:24-5:26).
+*   **Chemistry plus information:** Erwin Schrödinger's view that life relies on both chemistry and stored biological information—such as an 'aperiodic crystal' (later identified as DNA) (5:43-6:58).
+*   **Keeping moving and far from equilibrium:** Schrödinger's idea that life keeps moving long after it should have settled down, framed by physicists as a far-from-equilibrium system that takes in low-entropy energy and exports entropy to its surroundings (7:15-8:11, 8:51-9:02, 10:00-10:19).
+*   **Self-organization and heritability:** Systems that are self-constructing, able to grow, heal, or reproduce, and pass down mutable instructions across generations (10:20-10:55).
+*   **Information management in context:** Defining life by how information is stored, processed, and actively flows within a larger functional system or ecosystem, rather than just static genetic code (11:16-12:58, 12:59-13:27).
