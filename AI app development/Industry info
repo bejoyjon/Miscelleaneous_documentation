@@ -1,0 +1,12 @@
+https://youtu.be/2esNdX4-djY?si=L4zcMyDywIl4fuqG
+
+The video highlights eight AI predictions for 2027 grouped around building, thinking, and acting autonomously (00:53-01:39):
+
+*   **AI-native architecture:** Building systems from the ground up around foundation models and agent swarms with an orchestration layer rather than bolting chat widgets onto legacy software (01:40-03:57).
+*   **Agent-native web:** Creating dedicated agent interfaces—using standards like Model Context Protocol (MCP) and scoped permissions—alongside human UIs as agent traffic grows (04:00-06:14).
+*   **Neuro-architected AI models:** Designing brain-inspired architectures that balance fast, low-power pattern recognition with slower, multi-step reasoning along a continuum (06:15-08:38).
+*   **Continual learning agents:** Updating model weights from agent execution traces and feedback loops rather than relying only on static memory, while avoiding catastrophic forgetting (08:39-10:48).
+*   **Long-horizon agents:** Scaling agents to run reliably over longer tasks using smarter models, error recovery, and harnesses with checkpoints and context compaction (10:49-12:50).
+*   **Autonomous scientific discovery:** Using specialized agents to run hypothesis loops, filter candidates, and guide *in vitro* and lab experiments (12:51-14:13).
+*   **Agent identity and certification:** Assigning dedicated identities, runtime permissions, and verifiable skill credentials as enterprise agents scale (14:14-15:52).
+*   **AI pairing beyond coding:** Extending collaborative human-AI workflows into other software tools, such as video editing (15:53-17:13).
